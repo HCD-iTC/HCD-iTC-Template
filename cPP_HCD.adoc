@@ -1039,7 +1039,7 @@ Environments (TEE), Secure Enclave Processors (SEP), and so on.
 
 Case: AES algorithm
 
-* _128 bits, 192 bits, 256 bits, 512 bits_,
+* [selection: _128 bits, 192 bits, 256 bits, 512 bits (XTS mode only)_],
 
 Case: SEED algorithm
 
@@ -1051,7 +1051,7 @@ Case: HIGHT algorithm
 
 Case: LEA algorithm
 
-* _128 bits, 192 bits, 256 bits_
+* [selection: _128 bits, 192 bits, 256 bits_]
 
 ] that meet the following [selection:
 
@@ -1097,7 +1097,9 @@ Case: LEA algorithm
 
 *_Application Note:_*
 
-_For the first selection of FCS_COP.1.1/DataEncryption, the ST author chooses the mode or modes in which AES, SEED, HIGHT, or LEA operates. For the second selection, the ST author chooses the key sizes that are supported by this functionality. The modes and key sizes selected here correspond to the cipher suite selections made in the trusted channel requirements._
+_For the first selection of FCS_COP.1.1/DataEncryption, the ST author chooses the mode or modes in which AES, SEED, HIGHT, or LEA operates. For the key size selection, the ST author chooses, for each selected algorithm, the key sizes that are supported by this functionality. The modes and key sizes selected here correspond to the cipher suite selections made in the trusted channel requirements._
+
+_If XTS mode is selected, a cryptographic key of 256-bit or of 512-bit is allowed as specified in IEEE 1619. XTS-AES key is divided into two AES keys of equal size - for example, AES-128 is used as the underlying algorithm, when 256-bit key and XTS mode are selected. AES-256 is used when a 512-bit key and XTS mode are selected. The 512-bit key size may only be selected together with XTS mode._
 
 _If either SEED in GCM mode with non-repeating IVs or LEA in GCM mode with non-repeating IVs is selected, IV length must be equal to 96 bits, the deterministic IV construction method [SP800-38D, Section 8.2.1] must be used, and the MAC length t must be one of the values 96, 104, 112, 120, and 128 bits._
 
@@ -2040,7 +2042,7 @@ No other components.
 
 Case: AES algorithm
 
-* _128 bits, 192 bits, 256 bits, 512 bits_,
+* [selection: _128 bits, 192 bits, 256 bits, 512 bits (XTS mode only)_],
 
 Case: SEED algorithm
 
@@ -2052,7 +2054,7 @@ Case: HIGHT algorithm
 
 Case: LEA algorithm
 
-* _128 bits, 192 bits, 256 bits_
+* [selection: _128 bits, 192 bits, 256 bits_]
 
 ] that meet the following [selection:
 
@@ -2078,16 +2080,15 @@ Case: LEA algorithm
 
 ]
 
-
 *_Application Note:_*
 
 _This cPP allows for firmware/software encryption or hardware encryption._
 
-_If XTS Mode is selected, a cryptographic key of 256-bit or of 512-bit is allowed as specified in IEEE 1619. XTS-AES key is divided into two AES keys of equal size - for example, AES-128 is used as the underlying algorithm, when 256-bit key and XTS mode are selected.  AES-256 is used when a 512-bit key and XTS mode are selected._
+_If XTS Mode is selected, a cryptographic key of 256-bit or of 512-bit is allowed as specified in IEEE 1619. XTS-AES key is divided into two AES keys of equal size - for example, AES-128 is used as the underlying algorithm, when 256-bit key and XTS mode are selected.  AES-256 is used when a 512-bit key and XTS mode are selected. The 512-bit key size may only be selected together with XTS mode._
 
 _If either SEED in GCM mode with non-repeating IVs or LEA in GCM mode with non-repeating IVs is selected, IV length must be equal to 96 bits, the deterministic IV construction method [SP800-38D, Section 8.2.1] must be used, and the MAC length t must be one of the values 96, 104, 112, 120, and 128 bits._
 
-_The intent of this requirement is to specify the approved modes that the ST Author may select for encryption of the appropriate information on the Nonvolatile Storage Device.  For the first selection, the ST author should indicate the mode or modes supported by the TOE implementation.  The second selection indicates the key size to be used, which is identical to that specified for FCS_CKM.1/SKG.  The third selection must agree with the mode or modes chosen in the first selection.  If multiple modes are supported, it may be clearer in the ST if this component was iterated._
+_The intent of this requirement is to specify the approved modes that the ST Author may select for encryption of the appropriate information on the Nonvolatile Storage Device.  For the first selection, the ST author should indicate the mode or modes supported by the TOE implementation.  The key size selection indicates, for each selected algorithm, the key size(s) to be used, which must be consistent with those specified for FCS_CKM.1/SKG.  The third selection must agree with the mode or modes chosen in the first selection.  If multiple modes are supported, it may be clearer in the ST if this component was iterated._
 
 
 
