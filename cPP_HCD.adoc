@@ -72,6 +72,8 @@ Although the cPP and SD may contain minor editorial errors, the cPP is recognize
 
 * [#SFR-CRYPTO]#[SFR-CRYPTO]# Specification of Functional Requirements for Cryptography, Version 1.0, January 31, 2025.
 
+* [#PKG-TLS]#[PKG-TLS]# Functional Package for Transport Layer Security (TLS), Version 2.1, National Information Assurance Partnership (NIAP), 2025-08-25.
+
 * [#SD]#[SD]# Supporting Document Mandatory Technical Document: Evaluation Activities for collaborative Protection Profile for Hardcopy Devices, v2.0e-pre.1, 22 October 2026.
 
 For more see the http://www.commoncriteriaportal.org/[Common Criteria Portal].
@@ -234,7 +236,7 @@ As defined by the references <<CC1>>, <<CC2>>, <<CC3>>, and <<CC-E&I>> this cPP:
 === Package Claims
 The packages to which conformance can be claimed in conjunction with this cPP are:
 
-* Functional Package for Transport Layer Security (TLS) Version 2.1 (PKG_TLS_v2.1) conformant
+* Functional Package for Transport Layer Security (TLS) Version 2.1 (PKG_TLS_v2.1) <<PKG-TLS>> conformant
 
 All cryptographic selections in the above packages must comply with the FCS_COP and FCS_CKM requirements of this cPP while utilizing this cPP's defined FCS_RBG_EXT.1.
 
