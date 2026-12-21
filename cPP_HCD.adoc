@@ -2151,9 +2151,7 @@ Case: AES algorithm
 * [selection:
 
 ** _ISO/IEC 18033-3 (AES), [selection: NIST SP 800-38F, ISO/IEC 19772, no other standards]_,
-** _FIPS PUB 197 (AES), [selection: NIST SP 800-38F (KW,KWP), NIST SP 800-38D (GCM), NIST SP 800-38C (CCM)]_
-
-* ]
+** _FIPS PUB 197 (AES), [selection: NIST SP 800-38F (KW,KWP), NIST SP 800-38D (GCM), NIST SP 800-38C (CCM)]_],
 
 Case: SEED algorithm
 
