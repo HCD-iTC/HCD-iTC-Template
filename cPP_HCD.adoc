@@ -832,12 +832,6 @@ _The ST author selects all key generation schemes used for key establishment (in
 
 _If the TOE acts as a receiver in the key establishment schemes and is not configured to support mutual authentication, the TOE does not need to implement key generation._
 
-
-
-
-
-
-
 ==== FCS_CKM.1/SKG Cryptographic Key Generation (Symmetric Keys)
 
 ======
@@ -4751,8 +4745,6 @@ The description will also describe the following topics:
 * The diagram will include all keys from the initial authorization factor(s) to the BEV or DEK and any keys or values that contribute into the chain. It must list the cryptographic strength of each key and indicate how each key along the chain is protected with either options from key chaining requirement. The diagram should indicate the input used to derive or decrypt each key in the chain.
 * A functional (block) diagram showing the main components (such as memories and processors) the initial steps needed for the activities the TOE performs to ensure it encrypts the targeted resources when a user or administrator first provisions the product.
 
-
-
 [appendix]
 == Glossary
 
@@ -4879,6 +4871,9 @@ A User who has permission to control a Job and access its documents. Typically, 
 
 KDF::
 Key Derivation Functions
+
+KEM-DEM::
+Key-Encapsulation Mechanism – Data-Encapsulation Mechanism. A paradigm for public-key encryption in which a key-encapsulation mechanism (KEM) is combined with a symmetric-key encryption scheme (the DEM): the KEM produces a shared secret key, and the symmetric-key encryption scheme uses that key to encrypt the message. The construction performs key transport when the message is the key to be transported. In this cPP, the KEM is ML-KEM and the symmetric-key encryption scheme is a key wrapping algorithm. [NIST SP 800-227, Section 5.2.1]
 
 Leaf Key::
 An encryption key that is wrapped by either a root key or intermediate key. In an HCD the Leaf Key commonly acts as a DEK. 
@@ -5055,22 +5050,6 @@ XEX-based tweaked-codebook mode with ciphertext stealing
 
 [IEEE] IEEE Standards Dictionary (ISBN 973-0-7381-2601-2)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 [appendix]
 == Acronyms
 .Acronyms
@@ -5157,8 +5136,18 @@ XEX-based tweaked-codebook mode with ciphertext stealing
 |JISEC
 |Japan Information technology Security Evaluation and Certification scheme
 
+|KAS2
+|Key-Agreement Scheme 2 (NIST SP 800-56B)
+
 |KDF
 |Key Derivation Function
+
+|KEM
+|Key-Encapsulation Mechanism
+
+|KEM-DEM
+|Key-Encapsulation Mechanism – Data-Encapsulation Mechanism
+
 
 |KMD
 |Key Management Description
@@ -5169,11 +5158,20 @@ XEX-based tweaked-codebook mode with ciphertext stealing
 |LDAP
 |Lightweight Directory Access Protocol
 
+|LMS
+|Leighton-Micali Signature
+
 |MFD
 |Multifunction Device
 
 |MFP
 |Multifunction Printer, Multifunction Peripheral
+
+|ML-DSA
+|Module-Lattice-Based Digital Signature Algorithm
+
+|ML-KEM
+|Module-Lattice-Based Key-Encapsulation Mechanism
 
 |NAT
 |Network address translation
@@ -5253,15 +5251,13 @@ XEX-based tweaked-codebook mode with ciphertext stealing
 |TSS
 |TOE Summary Specification
 
+|XMSS
+|eXtended Merkle Signature Scheme
+
 |XTS
 |XEX-based tweaked-codebook mode with ciphertext stealing
 
 |===
-
-
-
-
-
 
 [appendix]
 == Definitions and Rationale Tables
