@@ -821,8 +821,8 @@ _The ST author can include other auditable events directly in the table; they ar
 * _FFC Schemes using ‘safe-prime’ groups that meet the following: “NIST Special Publication 800-56A Revision 3, Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography” and [selection: RFC 3526, RFC 7919]._
 * _KCDSA-based key establishment schemes using key size of [selection: (2048, 224) bit, (2048, 256) bit, (3072, 256) bit]: ISO/IEC 14888-3:2018, (Subclause 6.3) “KCDSA”_
 * _EC-KCDSA-based key establishment schemes using NIST curve of [selection: P-224, P-256, B-233, B-283, K-233, K-283]: ISO/IEC 14888-3:2018, (Subclause 6.7) “EC-KCDSA”_
-* _Module-Lattice-Based Key-Encapsulation Mechanism Standard using the parameter set ML-KEM-1024 that meets the following: [FIPS 203, Module-Lattice-Based Key-Encapsulation Mechanism Standard]_
-* _Module-Lattice-Based Digital Signature Standard using the parameter set ML-DSA-87 that meets the following [FIPS 204, Module-Lattice-Based Digital Signature Standard]_
+* _Module-Lattice-Based Key-Encapsulation Mechanism Standard using the parameter set ML-KEM-1024 that meets the following: FIPS 203, “Module-Lattice-Based Key-Encapsulation Mechanism Standard”_
+* _Module-Lattice-Based Digital Signature Standard using the parameter set ML-DSA-87 that meets the following: FIPS 204, “Module-Lattice-Based Digital Signature Standard”_
 
 ] *_+++<del>and specified cryptographic key sizes [assignment: cryptographic key sizes] that meet the following: [assignment: list of standards]</del>+++_*.
 
