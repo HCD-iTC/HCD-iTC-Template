@@ -4265,7 +4265,7 @@ The supplementary information required by this SD are:
 * [#CC3]#[CC3]# Common Criteria for Information Technology Security Evaluation, Part 3: Security assurance components, CCMB-2022-11-003, CC:2022 Revision 1, November 2022.
 * [#CEM]#[CEM]# Common Methodology for Information Technology Security Evaluation, Evaluation methodology, CCMB-2022-11-006, CC:2022 Revision 1, November 2022.
 * [#CPP_FDE_EE_V2.0]#[CPP_FDE_EE_V2.0]# collaborative Protection Profile for Full Drive Encryption - Encryption Engine, Version 2.0 September 09, 2016
-* [#addenda]#[addenda]# Errata and Interpretation for CC:2022 (Release 1) and CEM:2022 (Release 1), 002, Version 1.1, July 22, 2024.
+* [#addenda]#[addenda]# Errata and Interpretation for CC:2022 (Release 1) and CEM:2022 (Release 1), Version 1.2, 2025-10-15.
 * [#HCDcPP]#[HCDcPP]# {pp-name}, {pp-version}, {pp-date}
 
 [appendix]
