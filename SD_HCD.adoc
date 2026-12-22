@@ -230,7 +230,7 @@ key size(s) for all cryptographic protocols defined in the Security Target.
 
 The evaluator shall include test cases of FCS_CKM.1/AKG to the test subset. Note that FCS_CKM.1/AKG may not be mapped to the specific interface(s) after evaluator’s analysis during ADV_FSP.1.
 
-The evaluator shall produce test documentation for test cases of FCS_CKM.1/AKG. If there is no explicit external interface(s) mapped to FCS_CKM.1/AKG, the evaluator shall employ an alternative test approach (refer to CEM, section 15.2.2.)
+The evaluator shall produce test documentation for test cases of FCS_CKM.1/AKG. If there is no explicit external interface(s) mapped to FCS_CKM.1/AKG, the evaluator shall employ an alternative test approach (refer to CEM, section 16.2.2.)
 
 Note: The following tests require the developer to provide access to a test
 platform that provides the evaluator with tools that are typically not found on
@@ -434,7 +434,7 @@ If the TOE provides interfaces to configure the cryptographic key generation fun
 
 The evaluator shall include test cases of FCS_CKM.1/SKG to the test subset. Note that FCS_CKM.1/SKG may not be mapped to the specific interface(s) after evaluator’s analysis during ADV_FSP.1.
 
-The evaluator shall produce test documentation for test cases of FCS_CKM.1/SKG. If there is no explicit external interface(s) mapped to FCS_CKM.1/SKG, the evaluator shall employ an alternative test approach (refer to CEM, section 15.2.2.)
+The evaluator shall produce test documentation for test cases of FCS_CKM.1/SKG. If there is no explicit external interface(s) mapped to FCS_CKM.1/SKG, the evaluator shall employ an alternative test approach (refer to CEM, section 16.2.2.)
 
 For each selected key size, the evaluator shall configure the symmetric key generation capability. The evaluator shall use the description of the RBG interface to verify that the TOE requests and receives an amount of RBG output greater than or equal to the requested key size.
 
@@ -1476,7 +1476,7 @@ services.
 
 The evaluator shall include test cases of FCS_COP.1/SigGen to the test subset. Note that FCS_COP.1/SigGen may not be mapped to the specific interface(s) after evaluator’s analysis during ADV_FSP.1.
 
-The evaluator shall produce test documentation for test cases of FCS_COP.1/SigGen. If there is no explicit external interface(s) mapped to FCS_COP.1/SigGen, the evaluator shall employ an alternative test approach (refer to CEM, section 15.2.2.).
+The evaluator shall produce test documentation for test cases of FCS_COP.1/SigGen. If there is no explicit external interface(s) mapped to FCS_COP.1/SigGen, the evaluator shall employ an alternative test approach (refer to CEM, section 16.2.2.).
 
 Each section below contains tests the evaluators shall perform for each selected digital signature scheme. Based on the assignments and selections in the requirement, the evaluators choose the specific activities that correspond to those selections.
 
@@ -1858,7 +1858,7 @@ appropriate instructions for configuring the RNG functionality.
 
 The evaluator shall include test cases of FCS_RBG_EXT.1 to the test subset. Note that FCS_RBG_EXT.1 may not be mapped to the specific interface(s) after evaluator’s analysis during ADV_FSP.1.
 
-The evaluator shall produce test documentation for test cases of FCS_RBG_EXT.1. If there is no explicit external interface(s) mapped to FCS_RBG_EXT.1, the evaluator shall employ an alternative test approach (refer to CEM, section 15.2.2.).
+The evaluator shall produce test documentation for test cases of FCS_RBG_EXT.1. If there is no explicit external interface(s) mapped to FCS_RBG_EXT.1, the evaluator shall employ an alternative test approach (refer to CEM, section 16.2.2.).
 
 The evaluator shall perform 15 trials for the RNG implementation. If the RNG
 is configurable, the evaluator shall perform 15 trials for each configuration considering the following parameters as selected in FCS_RBG_EXT.1.1 and supported by the implementation:
@@ -2829,7 +2829,7 @@ The evaluator shall review the KMD to ensure that all keys are wrapped using the
 
 The evaluator shall include test cases of FCS_COP.1/KeyWrap to the test subset. Note that FCS_COP.1/KeyWrap may not be mapped to the specific interface(s) after evaluator’s analysis during ADV_FSP.1.
 
-The evaluator shall produce test documentation for test cases of FCS_COP.1/KeyWrap. If there is no explicit external interface(s) mapped to FCS_COP.1/KeyWrap, the evaluator shall employ an alternative test approach (refer to CEM, section 15.2.2.).
+The evaluator shall produce test documentation for test cases of FCS_COP.1/KeyWrap. If there is no explicit external interface(s) mapped to FCS_COP.1/KeyWrap, the evaluator shall employ an alternative test approach (refer to CEM, section 16.2.2.).
 
 The evaluator shall perform the following tests or witness respective tests executed by the developer if technically possible, otherwise an analysis of the implementation representation has to be performed.
 
@@ -3792,7 +3792,7 @@ The evaluator shall examine the vendor’s KMD to ensure that all keys used are 
 
 The evaluator shall include test cases of FCS_CKM.5 to the test subset. Note that FCS_CKM.5 may not be mapped to the specific interface(s) after evaluator’s analysis during ADV_FSP.1.
 
-The evaluator shall produce test documentation for test cases of FCS_CKM.5. If there is no explicit external interface(s) mapped to FCS_CKM.5, the evaluator shall employ an alternative test approach (refer to CEM, section 15.2.2.).
+The evaluator shall produce test documentation for test cases of FCS_CKM.5. If there is no explicit external interface(s) mapped to FCS_CKM.5, the evaluator shall employ an alternative test approach (refer to CEM, section 16.2.2.).
 
 The evaluator shall perform the following tests or witness respective tests executed by the developer if technically possible, otherwise an analysis of the implementation representation has to be performed.
 
@@ -4006,7 +4006,7 @@ TSFI.
 |<<ADV_FSP.1-3 Evaluation Activity>>: __The evaluator shall check the interface documentation to ensure it identifies and describes the parameters for each TSFI that is identified as being security relevant.__
 
 |ADV_FSP.1-4 The evaluator *__shall examine__* the rationale provided by the developer for the implicit categorisation of interfaces as SFR-non-interfering to determine that it is accurate.
-|Paragraph 609 from the CEM: "In the case where the developer has provided adequate documentation to perform the analysis called for by the rest of the work units for this component without explicitly identifying SFR-enforcing and SFR-supporting interfaces, this work unit should be considered satisfied."
+|CEM:2022, subclause 13.4.1, work unit ADV_FSP.1-4 states: "In the case where the developer has provided adequate documentation to perform the analysis called for by the rest of the work units for this component without explicitly identifying SFR-enforcing and SFR-supporting interfaces, this work unit should be considered satisfied."
 
 Since the rest of the ADV_FSP.1 work units will have been satisfied upon completion of the EAs, it follows that this work unit is satisfied as well.
 
