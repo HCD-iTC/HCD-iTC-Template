@@ -3297,7 +3297,7 @@ The following tests shall be performed.
 
 * Test 1.a: If “according to the security strength associated with the negotiated Diffie-Hellman group” has been selected, for each supported authentication methods and DH
 groups, demonstrate the TOE uses phase 1 and phase 2 nonces meeting the strength
-requirement defined in NIST SP 800-57 for the appropriate DH group.
+requirement defined in NIST SP 800-57 Part 1 Revision 5 for the appropriate DH group.
 
 * Test 1.b: If “at least 128 bits in size and at least half the output size of the negotiated
 pseudorandom function (PRF) hash” has been selected, for each supported
@@ -4258,8 +4258,6 @@ The supplementary information required by this SD are:
 
 * [#2600]#[2600]# IEEE Std. 2600™-2008 “IEEE Standard for Information Technology: Hardcopy Device and System Security”
 * [#2600.1]#[2600.1]# IEEE Std. 2600.1™-2009 “IEEE Standard for a Protection Profile in Operational Environment A”
-* [#610.12]#[610.12]#  IEEE Std 610.12-1990 “IEEE Standard Glossary of Software Engineering Terminology”
-* [#8802-6]#[8802-6]# ISO/IEC 8802-6:1994 “Information technology – Telecommunications and information exchange between systems – Local and metropolitan area networks – Specific requirements – Part 6”
 * [#CC1]#[CC1]# Common Criteria for Information Technology Security Evaluation, Part 1: Introduction and general model, CCMB-2022-11-001, CC:2022 Revision 1, November 2022.
 * [#CC2]#[CC2]# Common Criteria for Information Technology Security Evaluation, Part 2: Security functional components, CCMB-2022-11-002, CC:2022 Revision 1, November 2022.
 * [#CC3]#[CC3]# Common Criteria for Information Technology Security Evaluation, Part 3: Security assurance components, CCMB-2022-11-003, CC:2022 Revision 1, November 2022.
@@ -4583,7 +4581,7 @@ Protection Profile::
 Implementation-independent statement of security needs for a TOE type. [CC1]
 
 Read::
-To access data from a storage device or data medium. (Note that in this case, the data medium may be a printed output, and therefore, release of a print job is a “read” operation) [610.12]
+To access data from a storage device or data medium. (Note that in this case, the data medium may be a printed output, and therefore, release of a print job is a “read” operation)
 
 Security Assurance Requirement::
 A description of how assurance is to be gained that the TOE meets the SFRs. [CC1]
