@@ -2545,7 +2545,6 @@ _The list of trusted certification authorities can only be selected if x509v3 -s
 
 *Dependencies:* +
 	FCS_CKM.1/AKG Cryptographic Key Generation (Asymmetric Keys) +
-	FCS_CKM.1/SKG Cryptographic Key Generation (Symmetric Keys) +
 	FCS_CKM.2 Cryptographic Key Establishment +
 	FCS_COP.1/DataEncryption Cryptographic operation (Data Encryption/decryption) +
 	FCS_COP.1/SigGen Cryptographic operation (Signature Generation and Verification) +
@@ -3076,13 +3075,12 @@ _Testing of cryptographic functions implemented in the protected storage device 
 	No other components.
 
 *Dependencies:* +
-  [	FCS_COP.1/KeyWrap Cryptographic operation (Key Wrapping), +
-	FCS_SMC_EXT.1 Extended: Submask Combining, +
-	FCS_CKM.6 Timing and event of cryptographic key destruction, +
-	FCS_COP.1/KeyEnc Cryptographic operation (Key Encryption), +
-	FCS_CKM.5 Cryptographic key derivation, +
-		and/or +
-	FCS_COP.1/KeyTransport Cryptographic operation (Key Transport) ]
+[ FCS_COP.1/KeyWrap Cryptographic operation (Key Wrapping), and/or +
+FCS_SMC_EXT.1 Extended: Submask Combining, and/or +
+FCS_COP.1/KeyEnc Cryptographic operation (Key Encryption), and/or +
+FCS_CKM.5 Cryptographic key derivation, and/or +
+FCS_COP.1/KeyTransport Cryptographic operation (Key Transport) ], +
+FCS_CKM.6 Timing and event of cryptographic key destruction
 ======
 
 *_Application Note:_*
@@ -3550,13 +3548,12 @@ The following actions should be auditable if FAU_GEN Security Audit Data Generat
 No other components.
 
 *Dependencies:* +
- [ FCS_COP.1/KeyWrap Cryptographic operation (Key Wrapping), +
-	FCS_SMC_EXT.1 Extended: Submask Combining, +
-	FCS_CKM.6 Timing and event of cryptographic key destruction, +
-	FCS_COP.1/KeyEnc Cryptographic operation (Key Encryption), +
-	FCS_CKM.5 Cryptographic key derivation, +
-	and/or +
-	FCS_COP.1/KeyTransport Cryptographic operation (Key Transport) ].
+[ FCS_COP.1/KeyWrap Cryptographic operation (Key Wrapping), and/or +
+FCS_SMC_EXT.1 Extended: Submask Combining, and/or +
+FCS_COP.1/KeyEnc Cryptographic operation (Key Encryption), and/or +
+FCS_CKM.5 Cryptographic key derivation, and/or +
+FCS_COP.1/KeyTransport Cryptographic operation (Key Transport) ], +
+FCS_CKM.6 Timing and event of cryptographic key destruction
 ======
 
 FCS_KYC_EXT.1.1 The TSF shall maintain a key chain of: [selection: _one, using a submask as the BEV or DEK; intermediate keys originating from one or more submask(s) to the BEV or DEK using the following method(s)_: [selection: _key wrapping as specified in FCS_COP.1/KeyWrap, key combining as specified in FCS_SMC_EXT.1, key encryption as specified in FCS_COP.1/KeyEnc, key derivation as specified in FCS_CKM.5, key transport as specified in FCS_COP.1/KeyTransport_]] while maintaining an effective strength of [selection: _128 bits, 256 bits_].
@@ -5812,11 +5809,11 @@ The dependencies between SFRs implemented by the TOE are addressed as follows.
 | FAU_STG.2 | FAU_GEN.1 | FAU_GEN.1 included
 | FAU_STG.5 | FAU_STG.2, FAU_GEN.1 | FAU_STG.2 included, FAU_GEN.1 included
 
-| FCS_CKM.1/AKG | FCS_CKM.2 or FCS_COP.1/SigGen, FCS_CKM.6 | FCS_CKM.2 and FCS_COP.1/SigGen included, FCS_CKM.6 included
+| FCS_CKM.1/AKG | [FCS_CKM.2 or FCS_COP.1/SigGen], FCS_CKM.6 | FCS_CKM.2 and FCS_COP.1/SigGen included, FCS_CKM.6 included
 | FCS_CKM.1/SKG | [FCS_COP.1/DataEncryption, or FCS_COP.1/StorageEncryption, or FCS_COP.1/KeyWrap, or FCS_COP.1/KeyEnc, or FCS_COP.1/KeyedHash, or FCS_COP.1/CMAC], FCS_CKM.6, FCS_RBG_EXT.1 | FCS_COP.1/DataEncryption included, FCS_CKM.6 included, FCS_RBG_EXT.1 included, FCS_COP.1/StorageEncryption and FCS_COP.1/KeyWrap and FCS_COP.1/KeyEnc and FCS_COP.1/KeyedHash and FCS_COP.1/CMAC included as selection-based SFRs
 | FCS_CKM.2 | FCS_CKM.1/AKG, FCS_CKM.6, [if selected: FCS_COP.1/KeyEncap] | FCS_CKM.1/AKG included, FCS_CKM.6 included, FCS_COP.1/KeyEncap included as selection-based SFR
 
-| FCS_CKM.6 | FCS_CKM.1 or FCS_CKM.5 | FCS_CKM.1 included, or FCS_CKM.5 included as selection-based SFR
+| FCS_CKM.6 | [FCS_CKM.1 or FCS_CKM.5] | FCS_CKM.1 included, or FCS_CKM.5 included as selection-based SFR
 
 | FCS_COP.1/DataEncryption | FCS_CKM.1/SKG, FCS_CKM.6 | FCS_CKM.1/SKG included, FCS_CKM.6 included
 | FCS_COP.1/SigGen | FCS_CKM.1/AKG, FCS_CKM.6 | FCS_CKM.1/AKG included, FCS_CKM.6 included
@@ -5861,8 +5858,8 @@ The dependencies between SFRs implemented by the TOE are addressed as follows.
 
 | FTA_SSL.3 | FMT_SMR.1 | FMT_SMR.1 included
 
-| FTP_ITC.1 | FCS_IPSEC_EXT.1, or FCS_TLSC_EXT and/or FCS_TLSS_EXT, or FCS_SSHC_EXT or FCS_SSHS_EXT, or FCS_DTLSC_EXT and/or FCS_DTLSS_EXT, or FCS_HTTPS_EXT.1 | FCS_IPSEC_EXT.1 and FCS_SSHC_EXT.1 and FCS_SSHS_EXT.1 and FCS_HTTPS_EXT.1 included as selection-based SFRs. If TLS or DTLS is selected, the dependency is satisfied by the TLS and DTLS SFRs of the Functional Package for TLS <<PKG-TLS>>.
-| FTP_TRP.1/Admin | FCS_IPSEC_EXT.1, or FCS_TLSC_EXT and/or FCS_TLSS_EXT, or FCS_SSHC_EXT or FCS_SSHS_EXT, or FCS_DTLSC_EXT and/or FCS_DTLSS_EXT, or FCS_HTTPS_EXT.1 | FCS_IPSEC_EXT.1 and FCS_SSHC_EXT.1 and FCS_SSHS_EXT.1 and FCS_HTTPS_EXT.1 included as selection-based SFRs. If TLS or DTLS is selected, the dependency is satisfied by the TLS and DTLS SFRs of the Functional Package for TLS <<PKG-TLS>>.
+| FTP_ITC.1 | [FCS_IPSEC_EXT.1, or FCS_TLSC_EXT and/or FCS_TLSS_EXT, or FCS_SSHC_EXT or FCS_SSHS_EXT, or FCS_DTLSC_EXT and/or FCS_DTLSS_EXT, or FCS_HTTPS_EXT.1] | FCS_IPSEC_EXT.1 and FCS_SSHC_EXT.1 and FCS_SSHS_EXT.1 and FCS_HTTPS_EXT.1 included as selection-based SFRs. If TLS or DTLS is selected, the dependency is satisfied by the TLS and DTLS SFRs of the Functional Package for TLS <<PKG-TLS>>.
+| FTP_TRP.1/Admin | [FCS_IPSEC_EXT.1, or FCS_TLSC_EXT and/or FCS_TLSS_EXT, or FCS_SSHC_EXT or FCS_SSHS_EXT, or FCS_DTLSC_EXT and/or FCS_DTLSS_EXT, or FCS_HTTPS_EXT.1] | FCS_IPSEC_EXT.1 and FCS_SSHC_EXT.1 and FCS_SSHS_EXT.1 and FCS_HTTPS_EXT.1 included as selection-based SFRs. If TLS or DTLS is selected, the dependency is satisfied by the TLS and DTLS SFRs of the Functional Package for TLS <<PKG-TLS>>.
 |===
 
 
@@ -5889,7 +5886,7 @@ The dependencies between SFRs implemented by the TOE are addressed as follows.
 
 
 
-| FCS_HTTPS_EXT.1 | FCS_TLSC_EXT, and/or FCS_TLSS_EXT | Satisfied by the TLS client and/or TLS server SFRs of the Functional Package for TLS <<PKG-TLS>>.
+| FCS_HTTPS_EXT.1 | [FCS_TLSC_EXT, and/or FCS_TLSS_EXT] | Satisfied by the TLS client and/or TLS server SFRs of the Functional Package for TLS <<PKG-TLS>>.
 
 | FCS_COP.1/KeyedHash | FCS_RBG_EXT.1, FCS_COP.1/Hash, FTP_ITC.1 or FCS_CKM.1/AKG, FCS_CKM.6 | FCS_RBG_EXT.1 included, FCS_COP.1/Hash included, FTP_ITC.1 and FCS_CKM.1/AKG included, FCS_CKM.6 included
 
@@ -5926,27 +5923,11 @@ When FCS_COP.1/CMAC is applied to keys used in FPT_SBT_EXT.1, the cipher-based m
 
 | FPT_KYP_EXT.1 | FCS_KYC_EXT.1, [if selected: FCS_COP.1/KeyWrap], [if selected: FCS_COP.1/KeyEnc and/or FCS_COP.1/KeyTransport], [if selected: FCS_SMC_EXT.1] | FCS_KYC_EXT.1 included as conditionally-mandatory SFR, FCS_COP.1/KeyWrap included if selected, FCS_COP.1/KeyEnc included if selected, FCS_COP.1/KeyTransport included if selected, FCS_SMC_EXT.1 included if selected
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-| FCS_KYC_EXT.1 | FCS_COP.1/KeyWrap, FCS_SMC_EXT.1, FCS_CKM.6, FCS_COP.1/KeyEnc, FCS_CKM.5, and/or FCS_COP.1/KeyTransport | FCS_CKM.6 included, FCS_COP.1/KeyWrap and FCS_SMC_EXT.1 and FCS_COP.1/KeyEnc and FCS_CKM.5 and FCS_COP.1/KeyTransport included as selection-based SFRs
+| FCS_KYC_EXT.1 | [FCS_COP.1/KeyWrap, and/or FCS_SMC_EXT.1, and/or FCS_COP.1/KeyEnc, and/or FCS_CKM.5, and/or FCS_COP.1/KeyTransport], FCS_CKM.6 | FCS_CKM.6 included, FCS_COP.1/KeyWrap and FCS_SMC_EXT.1 and FCS_COP.1/KeyEnc and FCS_CKM.5 and FCS_COP.1/KeyTransport included as selection-based SFRs
 
 | FDP_DSK_EXT.1 | FCS_COP.1/StorageEncryption | FCS_COP.1/StorageEncryption included
 | FDP_FXS_EXT.1 | None |
-| FTP_TRP.1/NonAdmin | FCS_IPSEC_EXT.1, or FCS_TLSC_EXT and/or FCS_TLSS_EXT, or FCS_SSHC_EXT or FCS_SSHS_EXT, or FCS_DTLSC_EXT and/or FCS_DTLSS_EXT, or FCS_HTTPS_EXT.1 | FCS_IPSEC_EXT.1 and FCS_SSHC_EXT.1 and FCS_SSHS_EXT.1 and FCS_HTTPS_EXT.1 included as selection-based SFRs. If TLS or DTLS is selected, the dependency is satisfied by the TLS and DTLS SFRs of the Functional Package for TLS <<PKG-TLS>>.
+| FTP_TRP.1/NonAdmin | [FCS_IPSEC_EXT.1, or FCS_TLSC_EXT and/or FCS_TLSS_EXT, or FCS_SSHC_EXT or FCS_SSHS_EXT, or FCS_DTLSC_EXT and/or FCS_DTLSS_EXT, or FCS_HTTPS_EXT.1] | FCS_IPSEC_EXT.1 and FCS_SSHC_EXT.1 and FCS_SSHS_EXT.1 and FCS_HTTPS_EXT.1 included as selection-based SFRs. If TLS or DTLS is selected, the dependency is satisfied by the TLS and DTLS SFRs of the Functional Package for TLS <<PKG-TLS>>.
 | FIA_AFL.1 | FIA_UAU.1 | FIA_UAU.1 included
 
 |===
