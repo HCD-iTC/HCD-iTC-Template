@@ -5710,25 +5710,18 @@ Authorized Users are trained to use the TOE according to site security policies.
 | |FTP_ITC.1	|This requirement provides for a trusted communications channel to transmit the user and TSF data between the TOE and a trusted external IT entity.
 | |FTP_TRP.1/Admin	|This requirement provides for a trusted communications path between the TOE and the admin
 | |FCS_IPSEC_EXT.1	|This requirement defines the IPsec protocol for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
-| |FCS_TLSC_EXT.1	|This requirement defines the TLS protocol acting as a client without mutual authentication for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
-| |FCS_TLSS_EXT.1	|This requirement defines the TLS protocol acting as a server without mutual authentication for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
+| |TLS and DTLS SFRs of <<PKG-TLS>> |If TLS or DTLS is selected in FTP_ITC.1, FTP_TRP.1/Admin or FTP_TRP.1/NonAdmin, the applicable SFRs of the Functional Package for TLS define the TLS and DTLS protocols, acting as a client or a server and with or without mutual authentication, for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
 | |FCS_SSHC_EXT.1	|This requirement defines the SSH protocol acting as a client for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
 | |FCS_SSHS_EXT.1	|This requirement defines the SSH protocol acting as a server for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
 | |FCS_HTTPS_EXT.1 |This requirement defines the TLS/HTTPS protocol for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
 | |FCS_COP.1/KeyEncap |This requirement defines the use of a strong method for key encapsulation. 
 | |FCS_COP.1/KeyedHash	|This requirement defines the cryptographic algorithms that must be applied to perform keyed-hash message authentication.
 | |FIA_PSK_EXT.1 |This requirement defines the components of pre-shared keys for the IPsec protocol.
-| |FCS_DTLSC_EXT.1	|This requirement defines the DTLS protocol acting as a client without mutual authentication for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
-| |FCS_DTLSS_EXT.1	|This requirement defines the DTLS protocol acting as a server without mutual authentication for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
 | |FIA_X509_EXT.1	|This requirement defines the rules for the validation of X.509 certificates.
 | |FIA_X509_EXT.2	|This requirement defines the use of X.509 certificates for authentication of the protocols used for secure transmission of user and TSF data between the TOE and a trusted external IT entity.
 | |FIA_X509_EXT.3	|This requirement defines the rules for a certificate request for an X.509 certificate.
 | |FCS_CKM.1/AKG	|This requirement defines the cryptographic algorithms that must be applied to generate asymmetric cryptographic keys.
 | |FTP_TRP.1/NonAdmin	|This requirement provides for a trusted communications path between the TOE and a user who is not an admin.
-| |FCS_DTLSC_EXT.2	|This requirement defines the DTLS protocol acting as a client with mutual authentication for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
-| |FCS_DTLSS_EXT.2	|This requirement defines the DTLS protocol acting as a server with mutual authentication for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
-| |FCS_TLSC_EXT.2	|This requirement defines the TLS protocol acting as a client with mutual authentication for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
-| |FCS_TLSS_EXT.2	|This requirement defines the TLS protocol acting as a server with mutual authentication for the secure transmission of user and TSF data between the TOE and a trusted external IT entity.
 
 |*O.AUDIT* |FAU_GEN.1	|This requirement defines the minimum required auditable events and the required contents of the audit data.
 | |FAU_GEN.2	|This requirement enforces associating each auditable event with the identity of the user that caused the event.
@@ -5785,14 +5778,11 @@ Authorized Users are trained to use the TOE according to site security policies.
 | |FCS_COP.1/KeyEncap |This requirement defines the use of a strong method for key encapsulation. 
 | |FCS_SMC_EXT.1	|This requirement ensures the use of strong methods to perform submask combining.
 | |FCS_IPSEC_EXT.1	|This requirement defines the implementation of IPsec using strong cryptography.
-| |FCS_TLSC_EXT.1	|This requirement defines the implementation of TLS acting as a client without mutual authentication using strong cryptography.
-| |FCS_TLSS_EXT.1	|This requirement defines the implementation of TLS acting as a server without mutual authentication using strong cryptography.
+| |TLS and DTLS SFRs of <<PKG-TLS>> |If TLS or DTLS is selected in FTP_ITC.1, FTP_TRP.1/Admin or FTP_TRP.1/NonAdmin, the applicable SFRs of the Functional Package for TLS define the implementation of TLS and DTLS, acting as a client or a server and with or without mutual authentication, using strong cryptography.
 | |FCS_SSHC_EXT.1	|This requirement defines the implementation of SSH acting as a client without mutual authentication using strong cryptography.
 | |FCS_SSHS_EXT.1	|This requirement defines the implementation of SSH acting as a server without mutual authentication using strong cryptography.
 | |FCS_HTTPS_EXT.1 |This requirement defines the implementation of TLS/HTTPS using strong cryptography.
 | |FCS_COP.1/KeyedHash	|This requirement ensures the use of strong methods to perform keyed-hash message authentication.
-| |FCS_DTLSC_EXT.1	|This requirement defines the implementation of DTLS acting as a client without mutual authentication using strong cryptography.
-| |FCS_DTLSS_EXT.1	|This requirement defines the implementation of DTLS acting as a server without mutual authentication using strong cryptography.
 | |FCS_PCC_EXT.1 |This requirement ensures the use of strong methods to generate cryptographic passwords.
 | |FCS_CKM.5 |This requirement ensures the use of strong methods for performing cryptographic key derivation.
 | |FCS_COP.1/CMAC	|This requirement ensures the use of strong methods to perform cipher-based message authentication.
@@ -5800,11 +5790,6 @@ Authorized Users are trained to use the TOE according to site security policies.
 | |FCS_CKM.1/AKG	|This requirement ensures the generation of strong asymmetric keys.
 | |FPT_KYP_EXT.1 |This requirement ensures the use of strong methods to protection of key and key material.
 | |FCS_KYC_EXT.1 |This requirement ensures the use of strong methods to perform key chaining.
-| |FCS_DTLSC_EXT.2	|This requirement defines the implementation of DTLS acting as a client with mutual authentication using strong cryptography.
-| |FCS_DTLSS_EXT.2	|This requirement defines the implementation of DTLS acting as a server with mutual authentication using strong cryptography.
-| |FCS_TLSC_EXT.2	|This requirement defines the implementation of TLS acting as a client with mutual authentication using strong cryptography.
-| |FCS_TLSS_EXT.2	|This requirement defines the implementation of TLS acting as a server with mutual authentication using strong cryptography.
-
 
 |===
 
