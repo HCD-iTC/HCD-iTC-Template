@@ -3641,6 +3641,22 @@ In cases where the time threshold could not be reached due to TOE limitations, i
 
 In cases where the data transfer threshold could not be reached due to TOE limitations, it is acceptable to omit testing of this (SSH rekeying based on data transfer threshold) threshold.
 
+==== FCS_HTTPS_EXT.1 HTTPS selected
+
+===== TSS
+
+The evaluator shall examine the TSS and determine that enough detail is provided to explain how the implementation complies with RFC 2818.
+
+===== Guidance Documentation
+
+The evaluator shall examine the guidance documentation to verify it instructs the Administrator how to configure TOE for use as an HTTPS client or HTTPS server.
+
+===== Tests
+
+Tests are performed in conjunction with the TLS evaluation activities of the Functional Package for TLS referenced in Section 2.1 of <<HCDcPP>>.
+
+If the TOE is an HTTPS client or an HTTPS server utilizing X.509 client authentication, then the certificate validity shall be tested in accordance with testing performed for FIA_X509_EXT.1.
+
 ==== FCS_COP.1/KeyEncap Cryptographic Operation - Key Encapsulation
 
 ===== TSS
