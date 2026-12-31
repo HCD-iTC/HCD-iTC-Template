@@ -3647,7 +3647,7 @@ In cases where the data transfer threshold could not be reached due to TOE limit
 
 The evaluator shall ensure that the TSS documents that the selection of the key size is sufficient for the security strength of the key encapsulated.
 
-The evaluator shall examine the TSS to verify that any one-time values such as nonces or masks are constructed and used in accordance with the relevant standards. 
+The evaluator shall examine the TSS to verify that any one-time values required by the standards selected in FCS_COP.1.1/KeyEncap are constructed and used in accordance with those standards. 
 
 ===== Guidance Documentation
 
