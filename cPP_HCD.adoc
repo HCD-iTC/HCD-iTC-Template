@@ -2098,11 +2098,8 @@ No other components. +
 pass:[[][.line-through]#FDP_ITC.1 Import of user data without security attributes, or# +
 [.line-through]#FDP_ITC.2 Import of user data with security attributes, or# +
 FCS_CKM.1/AKG Cryptographic Key Generation (Asymmetric Keys)[.line-through]#, or# +
-[.line-through]#FCS_CKM.5 Cryptographic key derivation, or# +
-[.line-through]#FCS_CKM_EXT.7 Cryptographic key agreement, or# +
-[.line-through]#FCS_CKM_EXT.8 Password-based key derivation#] +
-FCS_CKM.6 Timing and event of cryptographic key destruction, +
-[.line-through]#FCS_OTV_EXT.1 One-Time Value#{endsb}.
+[.line-through]#FCS_CKM.5 Cryptographic key derivation#{endsb} +
+FCS_CKM.6 Timing and event of cryptographic key destruction
 ======
 
 *FCS_COP.1.1/KeyEncap:* The TSF shall perform key encapsulation in accordance with a specified cryptographic algorithm [selection: cryptographic algorithm] and cryptographic key sizes [selection: cryptographic algorithm parameters] that meet the following: [selection: list of standards].
