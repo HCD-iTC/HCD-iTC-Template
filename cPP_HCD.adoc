@@ -1122,12 +1122,12 @@ _If either SEED in GCM mode with non-repeating IVs or LEA in GCM mode with non-r
 
 * _Module-Lattice-based Digital Signature Algorithm using parameter set ML-DSA-87_
 
-* _Leighton-Micali Signature (LMS) scheme with parameters:_
+* _Leighton-Micali Signature (LMS) scheme, for signature verification only, with parameters:_
 ** _Private key size = [selection: 192 bits with [selection: SHA-256/192, SHAKE256/192], 256 bits with [selection: SHA-256, SHAKE256]]_
 ** _Winternitz parameter = [selection: 1, 2, 4, 8]_
 ** _Tree height = [selection: 5, 10, 15, 20, 25]_
 
-* _eXtended Merkle Signature Scheme (XMSS) with parameters:_
+* _eXtended Merkle Signature Scheme (XMSS), for signature verification only, with parameters:_
 ** _Private key size = [selection: 192 bits with [selection: SHA-256/192, SHAKE256/192], 256 bits with [selection: SHA-256, SHAKE256]]_
 ** _Tree height = [selection: 10, 16, 20]_
 
@@ -1174,6 +1174,7 @@ Case: XMSS Schemes
 
 _The ST Author chooses the algorithm(s) implemented to perform digital signatures. For the algorithm(s) chosen, the ST author makes the appropriate assignments/selections to specify the parameters that are implemented for that algorithm. The ST author ensures that the assignments and selections for this SFR include all the parameter values necessary for the cipher suites selected for the protocol SFRs (see <<appendix-a-protected-communications>>) that are included in the ST. The ST Author checks for consistency of selections with other FCS requirements, especially when supporting elliptic curves._
 
+_LMS and XMSS are stateful hash-based signature schemes. In this cPP they are used only to verify digital signatures, for example the signatures on firmware and software updates. The TOE is not required to generate LMS or XMSS signatures or LMS or XMSS key pairs, and it does not hold LMS or XMSS private keys or the signing state associated with them. The public key used for verification is provided to the TOE, for example by the manufacturer. For LMS and XMSS, the ST author therefore claims signature verification only._
 
 ==== FCS_COP.1/Hash Cryptographic Operation (Hash Algorithm)
 ======
@@ -5815,7 +5816,7 @@ The dependencies between SFRs implemented by the TOE are addressed as follows.
 | FCS_CKM.6 | [FCS_CKM.1 or FCS_CKM.5] | FCS_CKM.1 included, or FCS_CKM.5 included as selection-based SFR
 
 | FCS_COP.1/DataEncryption | FCS_CKM.1/SKG, FCS_CKM.6 | FCS_CKM.1/SKG included, FCS_CKM.6 included
-| FCS_COP.1/SigGen | FCS_CKM.1/AKG, FCS_CKM.6 | FCS_CKM.1/AKG included, FCS_CKM.6 included
+| FCS_COP.1/SigGen | FCS_CKM.1/AKG, FCS_CKM.6 | FCS_CKM.1/AKG included, FCS_CKM.6 included. For LMS and XMSS, FCS_COP.1/SigGen is limited to signature verification with a public key that is provided to the TOE. The TOE does not generate LMS or XMSS keys and holds no LMS or XMSS private key, so the key generation dependency does not apply to these two algorithms.
 
 | FCS_COP.1/Hash | None | FCS_COP.1/Hash performs a keyless hashing operation; the key-source and key-destruction dependencies of FCS_COP.1 do not apply.
 
