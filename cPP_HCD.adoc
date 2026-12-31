@@ -1049,14 +1049,14 @@ Case: LEA algorithm
 
 * [selection: _128 bits, 192 bits, 256 bits_]
 
-] that meet the following [selection:
+] that meet the following: [selection:
 
 Case: AES algorithm
 
 * _ISO 18033-3_,
 ** [selection: _CBC as specified in ISO 10116, CTR as specified in ISO 10116, GCM as specified in ISO 19772_],
 * _FIPS PUB 197 (AES)_,
-** [selection: _CBC as specified in NIST SP 800-38A, CTR as specified in NIST SP 800-38A, XTS as specified in NIST SP 38-E, GCM as specified in NIST SP 800-38D, CCM as specified in NIST SP 800-38C, KW as specified in NIST SP 800-38F, KWP as specified in NIST SP 800-38F_],
+** [selection: _CBC as specified in NIST SP 800-38A, CTR as specified in NIST SP 800-38A, XTS as specified in NIST SP 800-38E, GCM as specified in NIST SP 800-38D, CCM as specified in NIST SP 800-38C, KW as specified in NIST SP 800-38F, KWP as specified in NIST SP 800-38F_],
 
 Case: SEED algorithm
 
@@ -2052,7 +2052,7 @@ Case: LEA algorithm
 
 * [selection: _128 bits, 192 bits, 256 bits_]
 
-] that meet the following [selection:
+] that meet the following: [selection:
 
 Case: AES algorithm
 
@@ -2060,7 +2060,7 @@ Case: AES algorithm
 ** [selection: _CBC as specified in ISO 10116, GCM as specified in ISO/IEC 19772, and XTS as specified in IEEE 1619_],
 
 * _FIPS PUB 197 (AES)_,
-** [selection: _CBC as specified in NIST SP 800-38A, CTR as specified in NIST SP 800-38A, XTS as specified in NIST SP 38-E, GCM as specified in NIST SP 800-38D, CCM as specified in NIST SP 800-38C, KW as specified in NIST SP 800-38F, KWP as specified in NIST SP 800-38F_],
+** [selection: _CBC as specified in NIST SP 800-38A, CTR as specified in NIST SP 800-38A, XTS as specified in NIST SP 800-38E, GCM as specified in NIST SP 800-38D, CCM as specified in NIST SP 800-38C, KW as specified in NIST SP 800-38F, KWP as specified in NIST SP 800-38F_],
 
 Case: SEED algorithm
 
