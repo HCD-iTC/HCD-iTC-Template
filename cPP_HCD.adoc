@@ -1066,8 +1066,8 @@ Case: SEED algorithm
 ** _ISO/IEC 10116:2017, Clause 8 “CFB”,_
 ** _ISO/IEC 10116:2017, Clause 9 “OFB”,_
 ** _ISO/IEC 10116:2017, Clause 10 “CTR”,_
-** _ISO/IEC 19772:2009, Clause 8 “CCM”,_
-** _ISO/IEC 19772:2009, Clause 11 “GCM” and NIST SP800-38D_],
+** _ISO/IEC 19772:2020, Clause 7 “CCM”,_
+** _ISO/IEC 19772:2020, Clause 10 “GCM” and NIST SP800-38D_],
 
 Case: HIGHT algorithm
 
@@ -1086,8 +1086,8 @@ Case: LEA algorithm
 ** _ISO/IEC 10116:2017, Clause 8 “CFB”,_
 ** _ISO/IEC 10116:2017, Clause 9 “OFB”,_
 ** _ISO/IEC 10116:2017, Clause 10 “CTR”,_
-** _ISO/IEC 19772:2009, Clause 8 “CCM”,_
-** _ISO/IEC 19772:2009, Clause 11 “GCM” and NIST SP800-38D_]
+** _ISO/IEC 19772:2020, Clause 7 “CCM”,_
+** _ISO/IEC 19772:2020, Clause 10 “GCM” and NIST SP800-38D_]
 
 ]
 
@@ -2064,7 +2064,7 @@ Case: AES algorithm
 
 Case: SEED algorithm
 
-* _SEED as specified in ISO/IEC 18033-3:2010, [selection: CBC as specified in ISO/IEC 10116:2017 (clause 7), CFB as specified in ISO/IEC 10116:2017 (clause 8), OFB as specified in ISO/IEC 10116:2017 (clause 9), CTR as specified in ISO/IEC 10116:2017 (clause 10), CCM as specified in ISO/IEC 19772:2009 (clause 8), GCM as specified in ISO/IEC 19772:2009 (clause 11) and NIST SP800-38D],_
+* _SEED as specified in ISO/IEC 18033-3:2010, [selection: CBC as specified in ISO/IEC 10116:2017 (clause 7), CFB as specified in ISO/IEC 10116:2017 (clause 8), OFB as specified in ISO/IEC 10116:2017 (clause 9), CTR as specified in ISO/IEC 10116:2017 (clause 10), CCM as specified in ISO/IEC 19772:2020 (clause 7), GCM as specified in ISO/IEC 19772:2020 (clause 10) and NIST SP800-38D],_
 
 Case: HIGHT algorithm
 
@@ -2072,7 +2072,7 @@ Case: HIGHT algorithm
 
 Case: LEA algorithm
 
-* _LEA as specified in ISO/IEC 29192-2:2019, [selection: CBC as specified in ISO/IEC 10116:2017 (clause 7), CFB as specified in ISO/IEC 10116:2017 (clause 8), OFB as specified in ISO/IEC 10116:2017 (clause 9), CTR as specified in ISO/IEC 10116:2017 (clause 10), CCM as specified in ISO/IEC 19772:2009 (clause 8), GCM as specified in ISO/IEC 19772:2009 (clause 11) and NIST SP800-38D]_
+* _LEA as specified in ISO/IEC 29192-2:2019, [selection: CBC as specified in ISO/IEC 10116:2017 (clause 7), CFB as specified in ISO/IEC 10116:2017 (clause 8), OFB as specified in ISO/IEC 10116:2017 (clause 9), CTR as specified in ISO/IEC 10116:2017 (clause 10), CCM as specified in ISO/IEC 19772:2020 (clause 7), GCM as specified in ISO/IEC 19772:2020 (clause 10) and NIST SP800-38D]_
 
 ]
 
@@ -2151,11 +2151,11 @@ Case: AES algorithm
 
 Case: SEED algorithm
 
-* _[ISO/IEC 18033-3:2010 (SEED), [selection: ISO/IEC 19772:2009, NIST SP 800-38F, sec. 6.3]]_,
+* _[ISO/IEC 18033-3:2010 (SEED), [selection: ISO/IEC 19772:2020, NIST SP 800-38F, sec. 6.3]]_,
 
 Case: LEA algorithm
 
-* _[ISO/IEC 29192-2:2019 (LEA), [selection: ISO/IEC 19772:2009, NIST SP 800-38F, sec. 6.3]]_
+* _[ISO/IEC 29192-2:2019 (LEA), [selection: ISO/IEC 19772:2020, NIST SP 800-38F, sec. 6.3]]_
 
 ].
 
@@ -2186,11 +2186,11 @@ Case: AES algorithm
 
 Case: SEED algorithm
 
-* _SEED used in [selection: CCM, GCM] and cryptographic key size [selection: 128 bits, 256 bits] that meet the following: *SEED as specified in ISO/IEC 18033-3:2010,* [selection: CCM as specified in ISO/IEC 19772:2009, GCM as specified in ISO/IEC 19772:2009]_,
+* _SEED used in [selection: CCM, GCM] and cryptographic key size [selection: 128 bits, 256 bits] that meet the following: *SEED as specified in ISO/IEC 18033-3:2010,* [selection: CCM as specified in ISO/IEC 19772:2020, GCM as specified in ISO/IEC 19772:2020]_,
 
 Case: LEA algorithm
 
-* _LEA used in [selection: CCM, GCM] and cryptographic key size [selection: 128 bits, 256 bits] that meet the following: *LEA as specified in ISO/IEC 29192-2:2019,* [selection: CCM as specified in ISO/IEC 19772:2009, GCM as specified in ISO/IEC 19772:2009]_
+* _LEA used in [selection: CCM, GCM] and cryptographic key size [selection: 128 bits, 256 bits] that meet the following: *LEA as specified in ISO/IEC 29192-2:2019,* [selection: CCM as specified in ISO/IEC 19772:2020, GCM as specified in ISO/IEC 19772:2020]_
 
 ] [.line-through]#*_and cryptographic key sizes [assignment: cryptographic key sizes] that meet the following: [assignment: list of standards]_*#.
 

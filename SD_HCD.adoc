@@ -2922,11 +2922,11 @@ If the implementation supports plaintext of length not a multiple of 64-bits, th
    ** Replace current byte by a non-zero value and use the resulting plaintext as input to algorithm KWP-AE to generate ciphertexts;
    ** Verify that the implementation of KWP-AD in the TOE outputs FAIL on this input
 
-*SEED-GCM [ISO 19772, clause 11]*
+*SEED-GCM [ISO/IEC 19772:2020, clause 10]*
 
 Refer to FCS_COP.1/StorageEncryption for the required SEED-GCM testing. Each distinct SEED-GCM implementation shall be tested separately.
 
-*SEED-CCM [ISO 19772, clause 8]*
+*SEED-CCM [ISO/IEC 19772:2020, clause 7]*
 
 Refer to FCS_COP.1/StorageEncryption for the required SEED-CCM testing. Each distinct SEED-CCM implementation shall be tested separately.
 
@@ -3035,11 +3035,11 @@ If the implementation supports plaintext of length not a multiple of 64-bits, th
    ** Verify that the implementation of KWP-AD in the TOE outputs FAIL on this input
 
 
-*LEA-GCM [ISO 19772, clause 11]*
+*LEA-GCM [ISO/IEC 19772:2020, clause 10]*
 
 Refer to FCS_COP.1/StorageEncryption for the required LEA-GCM testing. Each distinct LEA-GCM implementation shall be tested separately.
 
-*LEA-CCM [ISO 19772, clause 8]*
+*LEA-CCM [ISO/IEC 19772:2020, clause 7]*
 
 Refer to FCS_COP.1/StorageEncryption for the required LEA-CCM testing. Each distinct LEA-CCM implementation shall be tested separately.
 
