@@ -1159,7 +1159,7 @@ Case: Elliptic Curve Korean Certificate-based Digital Signature Algorithm
 
 Case: ML-DSA Schemes
 
-* _NIST FIPS 204 (Section 5.2)_
+* _NIST FIPS 204 (Sections 5.2 and 5.3)_
 
 Case: LMS Schemes
 
