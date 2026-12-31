@@ -474,9 +474,9 @@ how to configure the TOE to use the selected key establishment scheme(s).
 The evaluator shall verify the implementation of the key establishment
 schemes supported by the TOE using the applicable tests below.
 
-*_SP800-56A Key Establishment Schemes_*
+*_NIST SP 800-56A Revision 3 Key Establishment Schemes_*
 
-The evaluator shall verify a TOE's implementation of SP800-56A key
+The evaluator shall verify a TOE's implementation of NIST SP 800-56A Revision 3 key
 agreement schemes using the following Function and Validity tests. These
 validation tests for each key agreement scheme verify that a TOE has
 implemented the components of the key agreement scheme according to the
@@ -501,7 +501,7 @@ The evaluator shall obtain the DKM, the corresponding TOE’s public keys
 (static and/or ephemeral), the MAC tag(s), and any inputs used in the KDF,
 such as the Other Information field OI and TOE id fields.
 
-If the TOE does not use a KDF defined in SP800-56A, the evaluator shall
+If the TOE does not use a KDF defined in NIST SP 800-56A Revision 3, the evaluator shall
 obtain only the public keys and the hashed value of the shared secret.
 
 The evaluator shall verify the correctness of the TSF’s implementation of a
@@ -517,7 +517,7 @@ _Validity Test_
 The Validity test verifies the ability of the TOE to recognize another party’s
 valid and invalid key agreement results with or without key confirmation. To
 conduct this test, the evaluator shall obtain a list of the supporting
-cryptographic functions included in the SP800-56A key agreement
+cryptographic functions included in the NIST SP 800-56A Revision 3 key agreement
 implementation to determine which errors the TOE should be able to
 recognize. The evaluator generates a set of 24 (FFC) or 30 (ECC) test vectors
 consisting of data sets including domain parameter values or NIST approved
@@ -1883,7 +1883,7 @@ operation (i.e., step (1)). The next two are additional input and entropy input 
 to generate (i.e., for step (2)). The final two are additional input and entropy input for the second
 call to generate (i.e., for step (3)). These values are randomly generated. “generate one block of
 random bits” means to generate random bits with number of returned bits equal
-to the Output Block Length (as defined in SP800-90A). The evaluator shall use a known-good implementation to verify that the Returned Bits output from step (3) is the result expected.
+to the Output Block Length (as defined in NIST SP 800-90A Revision 1). The evaluator shall use a known-good implementation to verify that the Returned Bits output from step (3) is the result expected.
 
 If the RNG does not have prediction resistance, each trial consists of steps (1)
 instantiate DRBG, (2) reseed, (3) generate the first block of random bits, (4)
@@ -2229,7 +2229,7 @@ Self-test is intended to detect malfunctions which may compromise the TSF. Since
 
 Although formal compliance is not mandated, the self-tests performed should aim for a level of confidence comparable to:
 
-* [FIPS 140-2], chap. 4.9.1, Cryptographic algorithm test for the verification of the correct operation of cryptographic functions. 
+* FIPS PUB 140-2, Section 4.9.1, or FIPS PUB 140-3 (ISO/IEC 19790:2012, subclause 7.10), Cryptographic algorithm test for the verification of the correct operation of cryptographic functions. 
 Alternatively, national requirements of any CCRA member state for the security evaluation of cryptographic functions should be considered as appropriate.
 
 The evaluator shall either verify that the self-tests described above are carried out during initial start-up or that the developer has justified any deviation from this.
