@@ -3771,7 +3771,7 @@ FCS_SNI_EXT.1.2 The TSF shall only use unique nonces with a minimum size of [64]
 
 The TSF is required to ensure that the generation of salts and nonces to be used by the cryptographic components of the TOE is to be performed in the specified manner.
 
-This extended component protects the communication data and storage data using cryptographic algorithms with specified Salt and Nonce Generation, and it is therefore placed in the FCS class with a single component.
+This extended component protects the storage data using cryptographic algorithms with specified Salt and Nonce Generation, and it is therefore placed in the FCS class with a single component.
 
 
 
