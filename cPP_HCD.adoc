@@ -1053,8 +1053,8 @@ Case: LEA algorithm
 
 Case: AES algorithm
 
-* _ISO 18033-3_,
-** [selection: _CBC as specified in ISO 10116, CTR as specified in ISO 10116, GCM as specified in ISO 19772_],
+* _ISO/IEC 18033-3:2010 (Subclause 5.2)_,
+** [selection: _CBC as specified in ISO/IEC 10116:2017 (Clause 7), CTR as specified in ISO/IEC 10116:2017 (Clause 10), GCM as specified in ISO/IEC 19772:2020 (Clause 10)_],
 * _FIPS PUB 197 (AES)_,
 ** [selection: _CBC as specified in NIST SP 800-38A, CTR as specified in NIST SP 800-38A, XTS as specified in NIST SP 800-38E, GCM as specified in NIST SP 800-38D, CCM as specified in NIST SP 800-38C, KW as specified in NIST SP 800-38F, KWP as specified in NIST SP 800-38F_],
 
@@ -1095,7 +1095,7 @@ Case: LEA algorithm
 
 _For the first selection of FCS_COP.1.1/DataEncryption, the ST author chooses the mode or modes in which AES, SEED, HIGHT, or LEA operates. For the key size selection, the ST author chooses, for each selected algorithm, the key sizes that are supported by this functionality. The modes and key sizes selected here correspond to the cipher suite selections made in the trusted channel requirements._
 
-_If XTS mode is selected, a cryptographic key of 256-bit or of 512-bit is allowed as specified in IEEE 1619. XTS-AES key is divided into two AES keys of equal size - for example, AES-128 is used as the underlying algorithm, when 256-bit key and XTS mode are selected. AES-256 is used when a 512-bit key and XTS mode are selected. The 512-bit key size may only be selected together with XTS mode._
+_If XTS mode is selected, a cryptographic key of 256-bit or of 512-bit is allowed as specified in IEEE Std. 1619-2018. XTS-AES key is divided into two AES keys of equal size - for example, AES-128 is used as the underlying algorithm, when 256-bit key and XTS mode are selected. AES-256 is used when a 512-bit key and XTS mode are selected. The 512-bit key size may only be selected together with XTS mode._
 
 _If either SEED in GCM mode with non-repeating IVs or LEA in GCM mode with non-repeating IVs is selected, IV length must be equal to 96 bits, the deterministic IV construction method [SP800-38D, Section 8.2.1] must be used, and the MAC length t must be one of the values 96, 104, 112, 120, and 128 bits._
 
@@ -1135,12 +1135,12 @@ _If either SEED in GCM mode with non-repeating IVs or LEA in GCM mode with non-r
 
 Case: RSA schemes
 
-*	_FIPS PUB 186-4, “Digital Signature Standard (DSS)”, Section 5.5, using PKCS #1 v2.1 Signature Schemes RSASSA-PSS and/or RSASSA-PKCS1v1_5; ISO/IEC 9796-2, Digital signature scheme 2 or Digital Signature scheme 3; RFC 8017 (Section 8.2) [PKCS #1 v2.2], FIPS PUB 186-5 (Section 5.4) [RSASSA-PKCS1-v1_5]._
+*	_FIPS PUB 186-4, “Digital Signature Standard (DSS)”, Section 5.5, using PKCS #1 v2.1 Signature Schemes RSASSA-PSS and/or RSASSA-PKCS1v1_5; ISO/IEC 9796-2:2010, Digital signature scheme 2 or Digital Signature scheme 3; RFC 8017 (Section 8.2) [PKCS #1 v2.2], FIPS PUB 186-5 (Section 5.4) [RSASSA-PKCS1-v1_5]._
 
 Case: Elliptic Curve Digital Signature Algorithm schemes
 
 * _FIPS PUB 186-5, “Digital Signature Standard (DSS)”, Section 6 and Appendix A,_
-* _Implementing “NIST curves” [selection: P-256, P-384, P-521]; ISO/IEC 14888-3, Section 6.4_
+* _Implementing “NIST curves” [selection: P-256, P-384, P-521]; ISO/IEC 14888-3:2018 (Subclause 6.6)_
 
 Case: Korean Certificate-based Digital Signature Algorithm
 
@@ -2056,8 +2056,8 @@ Case: LEA algorithm
 
 Case: AES algorithm
 
-* _ISO 18033-3_,
-** [selection: _CBC as specified in ISO 10116, GCM as specified in ISO/IEC 19772, and XTS as specified in IEEE 1619_],
+* _ISO/IEC 18033-3:2010 (Subclause 5.2)_,
+** [selection: _CBC as specified in ISO/IEC 10116:2017 (Clause 7), GCM as specified in ISO/IEC 19772:2020 (Clause 10), and XTS as specified in IEEE Std. 1619-2018_],
 
 * _FIPS PUB 197 (AES)_,
 ** [selection: _CBC as specified in NIST SP 800-38A, CTR as specified in NIST SP 800-38A, XTS as specified in NIST SP 800-38E, GCM as specified in NIST SP 800-38D, CCM as specified in NIST SP 800-38C, KW as specified in NIST SP 800-38F, KWP as specified in NIST SP 800-38F_],
@@ -2080,7 +2080,7 @@ Case: LEA algorithm
 
 _This cPP allows for firmware/software encryption or hardware encryption._
 
-_If XTS Mode is selected, a cryptographic key of 256-bit or of 512-bit is allowed as specified in IEEE 1619. XTS-AES key is divided into two AES keys of equal size - for example, AES-128 is used as the underlying algorithm, when 256-bit key and XTS mode are selected.  AES-256 is used when a 512-bit key and XTS mode are selected. The 512-bit key size may only be selected together with XTS mode._
+_If XTS Mode is selected, a cryptographic key of 256-bit or of 512-bit is allowed as specified in IEEE Std. 1619-2018. XTS-AES key is divided into two AES keys of equal size - for example, AES-128 is used as the underlying algorithm, when 256-bit key and XTS mode are selected.  AES-256 is used when a 512-bit key and XTS mode are selected. The 512-bit key size may only be selected together with XTS mode._
 
 _If either SEED in GCM mode with non-repeating IVs or LEA in GCM mode with non-repeating IVs is selected, IV length must be equal to 96 bits, the deterministic IV construction method [SP800-38D, Section 8.2.1] must be used, and the MAC length t must be one of the values 96, 104, 112, 120, and 128 bits._
 
@@ -2146,7 +2146,7 @@ Case: AES algorithm
 
 * [selection:
 
-** _ISO/IEC 18033-3 (AES), [selection: NIST SP 800-38F, ISO/IEC 19772, no other standards]_,
+** _ISO/IEC 18033-3:2010 (Subclause 5.2) (AES), [selection: NIST SP 800-38F, ISO/IEC 19772:2020 (Clause 6 for KW, Clause 7 for CCM, Clause 10 for GCM), no other standards]_,
 ** _FIPS PUB 197 (AES), [selection: NIST SP 800-38F (KW,KWP), NIST SP 800-38D (GCM), NIST SP 800-38C (CCM)]_],
 
 Case: SEED algorithm
@@ -2182,7 +2182,7 @@ _This requirement is used in the body of the ST if the ST Author chooses to use 
 
 Case: AES algorithm
 
-* _AES used in [[selection: CBC, GCM] mode] and cryptographic key sizes [selection: 128 bits, 192 bits, 256 bits] that meet the following: *AES as specified in [selection: ISO/IEC 18033-3, FIPS PUB 197]*, [selection: CBC as specified in [selection: ISO/IEC 10116, NIST SP 800-38A], GCM as specified in [selection: ISO/IEC 19772, NIST SP 800-38D]]_,
+* _AES used in [[selection: CBC, GCM] mode] and cryptographic key sizes [selection: 128 bits, 192 bits, 256 bits] that meet the following: *AES as specified in [selection: ISO/IEC 18033-3:2010 (Subclause 5.2), FIPS PUB 197]*, [selection: CBC as specified in [selection: ISO/IEC 10116:2017 (Clause 7), NIST SP 800-38A], GCM as specified in [selection: ISO/IEC 19772:2020 (Clause 10), NIST SP 800-38D]]_,
 
 Case: SEED algorithm
 
