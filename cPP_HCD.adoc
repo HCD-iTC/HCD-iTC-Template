@@ -2102,7 +2102,7 @@ FCS_CKM.1/AKG Cryptographic Key Generation (Asymmetric Keys)[.line-through]#, or
 FCS_CKM.6 Timing and event of cryptographic key destruction
 ======
 
-*FCS_COP.1.1/KeyEncap:* The TSF shall perform key encapsulation in accordance with a specified cryptographic algorithm [selection: cryptographic algorithm] and cryptographic key sizes [selection: cryptographic algorithm parameters] that meet the following: [selection: list of standards].
+*FCS_COP.1.1/KeyEncap:* The TSF shall perform [*key encapsulation*] in accordance with a specified cryptographic algorithm [selection: _cryptographic algorithm_] and cryptographic key sizes [selection: _cryptographic key sizes_] that meet the following: [selection: _list of standards_].
 
 The following table provides the allowed choices for completion of the selection
 operations of FCS_COP.1/KeyEncap.
