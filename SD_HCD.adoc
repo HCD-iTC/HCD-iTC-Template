@@ -1567,7 +1567,7 @@ The TOE must correctly verify the unmodified test case and fail to verify the mo
 
 *XMSS Signature Verification*
 
-To test the TOE’s ability to verify digital signatures using XMSS or XMSS MT, the evaluator shall perform the XMSS digital signature verification test using the following input parameters:
+To test the TOE’s ability to verify digital signatures using XMSS, the evaluator shall perform the XMSS digital signature verification test using the following input parameters:
 
 * Hash algorithm [SHA-256/192, SHAKE256/192, SHA-256, SHAKE256]
 * Tree height [10, 16, 20]
