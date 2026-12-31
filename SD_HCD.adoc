@@ -291,7 +291,7 @@ To test the TOE’s ability to generate asymmetric cryptographic keys using elli
 
 *_ECC Key Generation Test_*
 
-For each supported combination of the above input parameters the evaluator shall require the implementation under test to generate 10 private/public key pairs latexmath:[(d, Q)]. The private key, latexmath:[d], shall be generated using a random bit generator as specified in FCS_RBG.1. The private key, latexmath:[d], is used to compute the public key, latexmath:[Q']. The evaluator shall confirm that latexmath:[0 < d < n] (where latexmath:[n] is the order of the group), and the computed value latexmath:[Q'] is then compared to the generated public/private key pairs' public key, latexmath:[Q], to confirm that latexmath:[Q] is equal to latexmath:[Q'].
+For each supported combination of the above input parameters the evaluator shall require the implementation under test to generate 10 private/public key pairs latexmath:[(d, Q)]. The private key, latexmath:[d], shall be generated using a random bit generator as specified in FCS_RBG_EXT.1. The private key, latexmath:[d], is used to compute the public key, latexmath:[Q']. The evaluator shall confirm that latexmath:[0 < d < n] (where latexmath:[n] is the order of the group), and the computed value latexmath:[Q'] is then compared to the generated public/private key pairs' public key, latexmath:[Q], to confirm that latexmath:[Q] is equal to latexmath:[Q'].
 
 *_ECC Key Validation Test_*
 
