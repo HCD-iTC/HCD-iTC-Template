@@ -2007,7 +2007,6 @@ No other components.
 
 * _AES used in_ [selection:
 ** _CBC mode with non-repeating and unpredictable IVs_,
-** _CTR mode with a non-repeating initial counter and no repeated use of counter values across multiple messages with the same secret key_,
 ** _XTS mode with unique tweak values that are consecutive non-negative integers starting at an arbitrary non-negative integer_,
 ** _GCM mode with non-repeating IVs using [selection: deterministic, RBG-based] IV construction; the tag must be of length [selection: 96, 104, 112, 120, 128] bits_],
 
