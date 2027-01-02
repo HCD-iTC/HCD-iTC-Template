@@ -779,6 +779,14 @@ test using each selected key size.
 
 There is no need to test the decryption engine.
 
+*AES-XTS Tests*
+
+Refer to the XTS-AES Test in FCS_COP.1/StorageEncryption for the required AES-XTS testing. Each distinct AES-XTS implementation shall be tested separately.
+
+*AES-CCM Tests*
+
+Refer to the SEED-CCM Tests in this section for the required AES-CCM testing, using each AES key size selected in the ST in place of the 128-bit SEED key. Each distinct AES-CCM implementation shall be tested separately.
+
 *SEED-CBC Tests*
 
 For the SEED-CBC tests described below, the plaintext, ciphertext, and IV values shall consist of 128-bit blocks. To determine correctness, the evaluator shall compare the resulting values to those obtained by submitting the same inputs to a known-good implementation.
