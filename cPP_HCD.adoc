@@ -2009,10 +2009,7 @@ No other components.
 ** _CBC mode with non-repeating and unpredictable IVs_,
 ** _CTR mode with a non-repeating initial counter and no repeated use of counter values across multiple messages with the same secret key_,
 ** _XTS mode with unique tweak values that are consecutive non-negative integers starting at an arbitrary non-negative integer_,
-** _GCM mode with non-repeating IVs using [selection: deterministic, RBG-based] IV construction; the tag must be of length [selection: 96, 104, 112, 120, 128] bits_,
-** _CCM mode with unpredictable, non-repeating nonce, minimum size of 64 bits_,
-** _KW mode_,
-** _KWP mode_],
+** _GCM mode with non-repeating IVs using [selection: deterministic, RBG-based] IV construction; the tag must be of length [selection: 96, 104, 112, 120, 128] bits_],
 
 * SEED used in [selection:
 ** _CBC mode with non-repeating and unpredictable IVs,_
@@ -2062,7 +2059,7 @@ Case: AES algorithm
 ** [selection: _CBC as specified in ISO/IEC 10116:2017 (Clause 7), GCM as specified in ISO/IEC 19772:2020 (Clause 10), and XTS as specified in IEEE Std. 1619-2018_],
 
 * _FIPS PUB 197 (AES)_,
-** [selection: _CBC as specified in NIST SP 800-38A, CTR as specified in NIST SP 800-38A, XTS as specified in NIST SP 800-38E, GCM as specified in NIST SP 800-38D, CCM as specified in NIST SP 800-38C, KW as specified in NIST SP 800-38F, KWP as specified in NIST SP 800-38F_],
+** [selection: _CBC as specified in NIST SP 800-38A, XTS as specified in NIST SP 800-38E, GCM as specified in NIST SP 800-38D_],
 
 Case: SEED algorithm
 
